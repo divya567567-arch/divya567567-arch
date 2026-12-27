@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Divya Sharma
 
-<!--
-**divya567567-arch/divya567567-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student at the University of Texas at Dallas, graduating in May 2028. I enjoy building web applications and working across the frontend and backend. I'm looking for Summer 2027 software engineering internships.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[GATHER](https://github.com/pnagre05/tta-hacks/tree/gather-mvp-node/gather-mvp)** — Team-built group planning app with real-time scheduling, polls, and expense splitting. My focus was the React frontend, API integration, and live updates.
+- **[Hoop Game](https://github.com/Advaith-1506/Hoop-game)** — Basketball scoring app. I contributed the persistent SQLite storage, REST API, and ranked leaderboards.
+- **[Chef Voice](https://github.com/divya567567-arch/chef-voice)** — Team project from HackUTD DevDay. I worked on the FastAPI backend, integrating Gemini, ElevenLabs, and Firebase.
+
+**Languages & tools:** JavaScript, React, Python, Java, C++, Node.js, FastAPI, SQL, Git.
+
+[LinkedIn](https://linkedin.com/in/divyasharma228)
